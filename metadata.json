@@ -1,0 +1,6 @@
+{
+  "name": "COMELÂNDIA",
+  "description": "Restaurante e hamburgueria angolana na Província do Huambo. Hambúrgueres especiais, cachorros-quentes, batatas fritas, refeições completas e pedidos pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
