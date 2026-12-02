@@ -1,3 +1,15 @@
+import heroBurger from '../assets/images/hero_comelandia_burger_1796239863608.jpg';
+import burgerBaconEgg from '../assets/images/product_burger_bacon_egg_1796240274997.jpg';
+import artisanBurger from '../assets/images/menu_artisan_burger_1796239866518.jpg';
+import classicBurger from '../assets/images/product_burger_classico_1796240274053.jpg';
+import hotdogSolo from '../assets/images/product_cachorro_quente_1796240274966.jpg';
+import hotdogFriesCombo from '../assets/images/menu_hotdog_fries_1796239865786.jpg';
+import friesBasket from '../assets/images/product_batatas_fritas_1796240274783.jpg';
+import completeMeal from '../assets/images/menu_complete_meal_1796239866846.jpg';
+import chickenGrillMeal from '../assets/images/product_refeicao_frango_1796240275023.jpg';
+import naturalJuices from '../assets/images/product_sumo_natural_1796240275726.jpg';
+import refreshingDrinks from '../assets/images/menu_refreshing_drinks_1796239866210.jpg';
+
 export type MenuCategory =
   | 'Hambúrgueres especiais'
   | 'Hambúrgueres clássicos'
@@ -43,17 +55,17 @@ export const MENU_CATEGORIES: MenuCategory[] = [
 ];
 
 export const IMAGES = {
-  heroBurger: '/src/assets/images/hero_comelandia_burger_1796239863608.jpg',
-  burgerBaconEgg: '/src/assets/images/product_burger_bacon_egg_1796240274997.jpg',
-  artisanBurger: '/src/assets/images/menu_artisan_burger_1796239866518.jpg',
-  classicBurger: '/src/assets/images/product_burger_classico_1796240274053.jpg',
-  hotdogSolo: '/src/assets/images/product_cachorro_quente_1796240274966.jpg',
-  hotdogFriesCombo: '/src/assets/images/menu_hotdog_fries_1796239865786.jpg',
-  friesBasket: '/src/assets/images/product_batatas_fritas_1796240274783.jpg',
-  completeMeal: '/src/assets/images/menu_complete_meal_1796239866846.jpg',
-  chickenGrillMeal: '/src/assets/images/product_refeicao_frango_1796240275023.jpg',
-  naturalJuices: '/src/assets/images/product_sumo_natural_1796240275726.jpg',
-  refreshingDrinks: '/src/assets/images/menu_refreshing_drinks_1796239866210.jpg',
+  heroBurger,
+  burgerBaconEgg,
+  artisanBurger,
+  classicBurger,
+  hotdogSolo,
+  hotdogFriesCombo,
+  friesBasket,
+  completeMeal,
+  chickenGrillMeal,
+  naturalJuices,
+  refreshingDrinks,
 } as const;
 
 export const MENU_ITEMS: MenuItem[] = [
