@@ -27,12 +27,16 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
       - name: Instalar dependências
-        run: npm install
+        run: npm ci
 
       - name: Compilar website
         run: npm run build
+
+      - name: Confirmar pasta dist
+        run: test -f dist/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5
